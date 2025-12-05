@@ -1,0 +1,30 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+}
+
+.card img {
+  height: 220px;
+  object-fit: cover;
+}
+
+header {
+  background: linear-gradient(#10461480, #10461480),
+              url('../images/cover.png') center/cover no-repeat;
+  height: 60vh;
+  display: flex;
+  align-items: center;
+}
+
+.gallery-img {
+  height: 280px;
+  width: 100%;
+  object-fit: cover;
+  transition: 0.3s ease;
+  border-radius: 10px;
+}
+
+.gallery-img:hover {
+  transform: scale(1.03);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+}
+
